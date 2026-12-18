@@ -1,0 +1,4 @@
+line 4: expected 2 values
+line 5: minutes must be from 1 to 180
+line 7: minutes must be a whole number
+line 9: minutes must be from 1 to 180
